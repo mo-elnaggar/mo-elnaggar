@@ -2,7 +2,7 @@
 
 # Mohammed El-Naggar
 
-### Senior Odoo & ERP Implementation Consultant
+### Senior Odoo ERP Implementation Consultant
 
 Odoo 18 for retail and e-commerce · Cairo, Egypt
 

@@ -8,7 +8,7 @@ Odoo 18 for retail and e-commerce · Cairo, Egypt
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/moelnaggar8)
 [![Email](https://img.shields.io/badge/Email-714B67?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mo.elnaggar@inyourshoe.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/moelnaggar-iys)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mo-elnaggar)
 
 </div>
 
